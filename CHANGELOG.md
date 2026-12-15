@@ -9,6 +9,8 @@ Versioning](https://semver.org/spec/v2.0.0.html).
 ## [Unreleased]
 
 * Replaced the removed DBAL `getName()` call in the migrations.
+* Replaced the removed `Criteria::DESC` constant in the repositories.
+* Replaced the removed ORM `$_em` property in `UserRepository`.
 
 ## [2.0.4] - 2026-10-26
 
