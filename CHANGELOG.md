@@ -8,6 +8,8 @@ Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+* Replaced the removed DBAL `getName()` call in the migrations.
+
 ## [2.0.4] - 2026-10-26
 
 * [PR-103](https://github.com/itk-dev/kunstdatabasen/pull/103)
