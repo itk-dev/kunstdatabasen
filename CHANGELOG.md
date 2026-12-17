@@ -12,6 +12,10 @@ Versioning](https://semver.org/spec/v2.0.0.html).
 
 * [PR-104](https://github.com/itk-dev/kunstdatabasen/pull/104)
   * Upgraded bundles.
+* [PR-105](https://github.com/itk-dev/kunstdatabasen/pull/105)
+  * Replaced the removed DBAL `getName()` call in the migrations.
+  * Replaced the removed `Criteria::DESC` constant in the repositories.
+  * Replaced the removed ORM `$_em` property in `UserRepository`.
 
 ## [2.0.4] - 2026-10-26
 
