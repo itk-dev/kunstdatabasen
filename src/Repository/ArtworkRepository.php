@@ -11,7 +11,6 @@ namespace App\Repository;
 use App\Entity\Artwork;
 use App\Repository\Traits\OrderByTrait;
 use Doctrine\Bundle\DoctrineBundle\Repository\ServiceEntityRepository;
-use Doctrine\Common\Collections\Criteria;
 use Doctrine\ORM\Query;
 use Doctrine\Persistence\ManagerRegistry;
 
@@ -57,7 +56,7 @@ class ArtworkRepository extends ServiceEntityRepository
      *
      * @return Query
      */
-    public function getQuery(?string $search = null, ?string $type = null, ?string $status = null, ?string $category = null, ?string $building = null, ?int $yearFrom = null, ?int $yearTo = null, ?int $minWidth = null, ?int $maxWidth = null, ?int $minHeight = null, ?int $maxHeight = null, ?string $artistGender = null, ?int $priceFrom = null, ?int $priceTo = null, array $orderBy = [['createdAt', Criteria::DESC]]): Query
+    public function getQuery(?string $search = null, ?string $type = null, ?string $status = null, ?string $category = null, ?string $building = null, ?int $yearFrom = null, ?int $yearTo = null, ?int $minWidth = null, ?int $maxWidth = null, ?int $minHeight = null, ?int $maxHeight = null, ?string $artistGender = null, ?int $priceFrom = null, ?int $priceTo = null, array $orderBy = [['createdAt', 'DESC']]): Query
     {
         $qb = $this->createQueryBuilder('e');
 
