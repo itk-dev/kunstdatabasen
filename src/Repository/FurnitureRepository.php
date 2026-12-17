@@ -11,7 +11,6 @@ namespace App\Repository;
 use App\Entity\Furniture;
 use App\Repository\Traits\OrderByTrait;
 use Doctrine\Bundle\DoctrineBundle\Repository\ServiceEntityRepository;
-use Doctrine\Common\Collections\Criteria;
 use Doctrine\ORM\Query;
 use Doctrine\Persistence\ManagerRegistry;
 
@@ -47,7 +46,7 @@ class FurnitureRepository extends ServiceEntityRepository
      *
      * @return Query
      */
-    public function getQuery(?string $search = null, ?string $type = null, ?string $category = null, ?string $building = null, array $orderBy = [['purchaseDate', Criteria::DESC]]): Query
+    public function getQuery(?string $search = null, ?string $type = null, ?string $category = null, ?string $building = null, array $orderBy = [['purchaseDate', 'DESC']]): Query
     {
         $qb = $this->createQueryBuilder('e');
         null !== $search && $qb->andWhere('e.name LIKE :search')->setParameter('search', '%'.$search.'%');
