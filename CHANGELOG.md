@@ -8,6 +8,8 @@ Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [2.0.5] - 2026-12-17
+
 * [PR-104](https://github.com/itk-dev/kunstdatabasen/pull/104)
   * Upgraded bundles.
 
